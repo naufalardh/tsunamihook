@@ -1,4 +1,4 @@
-# TsunamiMod for GTA VI (ViceHook `.asi`)
+# TsunamiHook — GTA VI Tsunami Mod (ViceHook `.asi`)
 
 Open-source full-city tsunami and rising-ocean mod for **GTA VI Xbox Series build `1.0.2.1`** (PE timestamp `1794606036`), built as a native C++ [ViceHook](https://github.com/0x000NULL/vicehook) `.asi` plugin for offline story mode (tested on VODKA 0.7.3 + ViceHook 0.9.1).
 
