@@ -15,10 +15,12 @@ Open-source full-city tsunami and rising-ocean mod for **GTA VI Xbox Series buil
 - **Tsunami Controls & Presets**: Smooth Rising, Lowering, or Surge (Up/Down) motion, instant presets (`Start Tsunami!`, `Quick Flood +30 m`, `Mega Tsunami +80 m`, `Drain / Reset`), Beaufort wave scale (`Auto`–`12`), wave height multiplier, storm weather + lightning, unlimited underwater breath, and **`Protect Companion`** (prevents Lucia/Jason companions and nearby mission peds from drowning).
 - **INI Persistence**: Loads and saves settings via `TsunamiMod.ini` beside `TsunamiMod.asi`.
 
-## Install
+## Download & Install
+
+Download the latest prebuilt `.zip` from the **[Releases](https://github.com/naufalardh/tsunamihook/releases/latest)** page (or [build from source](#building) below):
 
 1. Install [ViceHook 0.9.1+](https://github.com/0x000NULL/vicehook/releases/latest) into your VODKA `mods\` folder.
-2. Copy `TsunamiMod.asi` and `TsunamiMod.ini` into that same `mods\` folder next to `ViceHook.dll`.
+2. Extract `TsunamiMod.asi` and `TsunamiMod.ini` from the latest release zip into that same `mods\` folder next to `ViceHook.dll`.
 3. Launch GTA VI story mode.
 
 ## Controls
